@@ -4,3 +4,42 @@
 ## ELEKTRONIKA DEPARTAMENTUA
 
 # Sonometroa
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
