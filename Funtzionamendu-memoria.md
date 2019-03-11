@@ -23,6 +23,10 @@ Guk aukeratutako sonometroa:
 ## Proteus eskemak
 Alternatiba aukeratuta, proiektua nola egin zitekeen pentsatu genuen, eta lehenbizi bonbilen proteusa egitea aukeratu genuen.
 14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. Balio hauek arduino programa egiteko erabili ditugu.
+Bonbilen eskema hurrengo hau da.
+<p align="center">
+  <img width="500" height="250" src="">
+</p>
 Ondoren, 4 displeyen proteusa egin genuen. 4 display jarriko ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, 8 segmentukoak dira. 
 Hasieran hurrengo argazkiko eskema egin genuen:
 <p align="center">
@@ -34,7 +38,9 @@ Baina kable asko behar genuela konturatu ginen eta ez zen txukuna geratuko. Bera
 Ondoren, gure proiektua alimentatu behar genuela konturatu ginen. Horretarako hiru elikatze iturri behar genituen. Arduinoa alimentatzeko bost voltio, hamalau bonbilentzako hamabi voltio eta displayak alimentatzeko bederatzi voltio behar genituen.
 Horretarako, eskema bat egin genuen, hiru aldiz inprimatu eta bakoitzan reguladore desberdinak jarri. 7805 (5 voltio irteeran izateko), 7809 (9 voltio irteeran izateko) eta 7812 (12 voltio izateko irteeran). 
 <p align="center">
-  <img width="460" height="300" src="">
+  <img width="500" height="250" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Alimentazioa.JPG">
 </p>
 Eskema horren hasieran, transformadore bat jarriko dugu entxufeak ematen digun 230 voltioak 20 voltioetara jeisteko.
+
+
 
