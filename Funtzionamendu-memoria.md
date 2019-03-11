@@ -8,6 +8,9 @@ Beraz bi alternatiba nagusi sortu ziren:
 ### 3.1.1. Sonometroa arduinarekin eraikitzea:
 
 KY-038 audio sensorea erabiliz, seinalea arduinora bidaliko du. Audio sensorea rango murriztua duenez, ez zigun balio eta gainera, ez zen zehatza.
+<p align="center">
+  <img width="460" height="300" src="">
+</p>
 
 
 ### 3.1.2. Sonometro bat erosi:
