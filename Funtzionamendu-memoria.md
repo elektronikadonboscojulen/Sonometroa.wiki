@@ -25,7 +25,7 @@ Alternatiba aukeratuta, proiektua nola egin zitekeen pentsatu genuen, eta lehenb
 14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. Balio hauek arduino programa egiteko erabili ditugu.
 Bonbilen eskema hurrengo hau da.
 <p align="center">
-  <img width="500" height="250" src="">
+  <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20proteus.JPG">
 </p>
 Ondoren, 4 displeyen proteusa egin genuen. 4 display jarriko ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, 8 segmentukoak dira. 
 Hasieran hurrengo argazkiko eskema egin genuen:
@@ -41,6 +41,12 @@ Horretarako, eskema bat egin genuen, hiru aldiz inprimatu eta bakoitzan regulado
   <img width="500" height="250" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Alimentazioa.JPG">
 </p>
 Eskema horren hasieran, transformadore bat jarriko dugu entxufeak ematen digun 230 voltioak 20 voltioetara jeisteko.
+
+## 3.3.   PCBen diseinua
+Eskemak egin ondoren, eskemaren PCBak diseinatu genituen ondoren imprimatzeko. PCBa bukatuta zegoenean, Circuit Cam programa erabili dugu artxiboak deskargatzeko eta LPKF makinan eskemak imprimatzeko.
+<p align="center">
+  <img width="500" height="250" src="">
+</p>
 
 
 
