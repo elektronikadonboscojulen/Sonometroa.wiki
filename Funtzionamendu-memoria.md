@@ -9,7 +9,7 @@ Beraz bi alternatiba nagusi sortu ziren:
 
 KY-038 audio sensorea erabiliz, seinalea arduinora bidaliko du. Audio sensorea rango murriztua duenez, ez zigun balio eta gainera, ez zen zehatza.
 <p align="center">
-  <img width="360" height="200" src="">
+  <img width="360" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Arduino%201.JPG">
 </p>
 
 
