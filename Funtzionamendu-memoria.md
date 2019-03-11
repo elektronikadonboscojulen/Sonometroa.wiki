@@ -25,6 +25,9 @@ Alternatiba aukeratuta, proiektua nola egin zitekeen pentsatu genuen, eta lehenb
 14 bombila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. Balio hauek arduino programa egiteko erabili ditugu.
 Ondoren, 4 displeyen proteusa egin genuen. 4 display jarriko ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, 8 segmentukoak dira. 
 Hasieran hurrengo argazkiko eskema egin genuen:
+<p align="center">
+  <img width="460" height="300" src="">
+</p>
 
 Baina kable asko behar genuela konturatu ginen eta ez zen txukuna geratuko. Beraz PCBa egitean, displeya plakaren azpian jarri genuen.
 
