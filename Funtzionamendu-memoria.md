@@ -44,9 +44,15 @@ Eskema horren hasieran, transformadore bat jarriko dugu entxufeak ematen digun 2
 
 ## 3.3.   PCBen diseinua
 Eskemak egin ondoren, eskemaren PCBak diseinatu genituen ondoren imprimatzeko. PCBa bukatuta zegoenean, Circuit Cam programa erabili dugu artxiboak deskargatzeko eta LPKF makinan eskemak imprimatzeko.
+Argazki hau, 14 bonbilen PCBaren diseinua da.
 <p align="center">
-  <img width="500" height="250" src="">
+  <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20PCB.JPG">
 </p>
+
+## 3.4.	Hardwarea
+Eskemak eta arduinoko programa egin ondoren, proiektuaren txasisa egin genuen. Ze materialez egitea pentsatzean, metalezko xaflez egitea erabaki genuen. Metalezko kaxa handi bat egiten hasi ginen, displayak oso handiak zirelako eta bestela sartzen ez zirelako. Gainera, 14 bonbilak fila batean jarri behar genituen eta kaixa oso luzea izan behar zuen.
+Bonbilak kolore desberdinekoak izateko, metakrilatozko hiru xafla moztu genituen ondo neurtuta. Xaflak, berdea horia eta gorriak ziren eta kaixan mozketa bat egin genuen bonbilak ikusteko eta gainean hiru xaflak segidan jarri genituen. 
+
 
 
 
