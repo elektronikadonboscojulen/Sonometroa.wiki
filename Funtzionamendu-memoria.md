@@ -36,7 +36,7 @@ Hasieran hurrengo argazkiko eskema egin genuen:
 Baina kable asko behar genuela konturatu ginen eta ez zen txukuna geratuko. Beraz PCBa egitean, displeya plakaren azpian jarri genuen.
 
 Ondoren, gure proiektua alimentatu behar genuela konturatu ginen. Horretarako hiru elikatze iturri behar genituen. Arduinoa alimentatzeko bost voltio, hamalau bonbilentzako hamabi voltio eta displayak alimentatzeko bederatzi voltio behar genituen.
-Horretarako, eskema bat egin genuen, hiru aldiz inprimatu eta bakoitzan reguladore desberdinak jarri. 7805 (5 voltio irteeran izateko), 7809 (9 voltio irteeran izateko) eta 7812 (12 voltio izateko irteeran). 
+Horretarako, eskema bat egin genuen, hiru aldiz inprimatu eta bakoitzan reguladore desberdinak jarri. 7805 (5 voltio irteeran izateko), 7809 (9 voltio irteeran izateko) eta 7812 (12 voltio izateko irteeran). Eskemaren hasieran, diodo zubi bat jarri dugu, hau, lau diodo jarraian jartzea da eta korronte alterno bat zuzena bihurtzeko jartzen da.
 <p align="center">
   <img width="500" height="250" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Alimentazioa.JPG">
 </p>
