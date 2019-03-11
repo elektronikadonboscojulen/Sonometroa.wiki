@@ -5,6 +5,8 @@
 
 # Sonometroa
 
+Egileak: Lander Pedruezo, Aitor Pazos eta Julen Perez.
+
 
 
 
