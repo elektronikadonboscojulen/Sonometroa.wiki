@@ -1,7 +1,7 @@
 # FUNTZIONAMENTU MEMORIA
 Atal honetan, proiektua nola egin dugun zehaztasunez azalduko dugu. Hainbat ataletan sailkatuko dugu txukunagoa egiteko.
  
-## Alternatibak
+## 3.1 Alternatibak
 Proiektua aurkeztu zigutenean, lehenbizi, proiektua nola egin genezakegun interneten begiratu genuen.
 Hasieran, sonometro bat nola eraikitzea erakusten ziguten webguneetara sartu ginen, baina arduinoko audio sentsoreak ez zuen guk behar genuen audioko rangoa hartzen. 
 Beraz bi alternatiba nagusi sortu ziren:
@@ -14,15 +14,15 @@ KY-038 audio sensorea erabiliz, seinalea arduinora bidaliko du. Audio sensorea r
 
 
 ### 3.1.2. Sonometro bat erosi:
-Sonometro bat erosi eta seinalea arduinora eraman. Sonometro profesional bat denez, askoz zehatzagoa da. Gure proiektuan zehaztasun osoa nahi dugunez, sonometro profesional bat erostea aukeratu genuen. Horrela, sonometroa dezibelioak neurtuko ditu. Alternatiba hau aukeratu dugu proiektua egiteko.
+Sonometro bat erosi eta seinalea arduinora eraman. Sonometro profesional bat denez, askoz zehatzagoa da. Gure proiektuan zehaztasun osoa nahi dugunez, sonometro profesional bat erostea aukeratu genuen. Horrela, sonometroa dezibelioak neurtuko ditu. Aukera hau oso garestia da sonometro profesionalak diru asko balio dutelako, baina prototipo bat denez alternatiba hau aukeratu dugu proiektua egiteko.
 Guk aukeratutako sonometroa:
 <p align="center">
   <img width="160" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Arduino%202.JPG">
 </p>
 
-## Proteus eskemak
+## 3.2 Proteus eskemak
 Alternatiba aukeratuta, proiektua nola egin zitekeen pentsatu genuen, eta lehenbizi bonbilen proteusa egitea aukeratu genuen.
-14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. Balio hauek arduino programa egiteko erabili ditugu.
+14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. Balio hauek arduino programa egiteko erabili ditugu. Arduino mega bat erabili dugu proiektua egiteko, irteera asko genituelako eta arduino unorekin ezin genuelako egin irteera gutxi dituelako.
 Bonbilen eskema hurrengo hau da.
 <p align="center">
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20proteus.JPG">
