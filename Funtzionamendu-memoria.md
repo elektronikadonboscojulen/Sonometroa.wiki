@@ -22,18 +22,20 @@ Guk aukeratutako sonometroa:
 
 ## 3.2 Proteus eskemak
 Alternatiba aukeratuta, proiektua nola egin zitekeen pentsatu genuen, eta lehenbizi bonbilen proteusa egitea aukeratu genuen.
-14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. Balio hauek arduino programa egiteko erabili ditugu. Arduino mega bat erabili dugu proiektua egiteko, irteera asko genituelako eta arduino unorekin ezin genuelako egin irteera gutxi dituelako.
+Ze bonbila jarri behar genuen erabaki genuen. Argi asko eman behar zuela erabaki genuen, proiektua jangela baterako egokia zela erabaki genuelako, eta jangelan bonbilak piztu direla ikusteko argi asko eman behar zutelako.
+
+Behin bonbilak erosita,14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. Balio hauek arduino programa egiteko erabili ditugu. Arduino mega bat erabili dugu proiektua egiteko, irteera asko genituelako eta arduino unorekin ezin genuelako egin irteera gutxi dituelako.
 Bonbilen eskema hurrengo hau da.
 <p align="center">
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20proteus.JPG">
 </p>
-Ondoren, 4 displeyen proteusa egin genuen. 4 display jarriko ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, 8 segmentukoak dira. 
+Ondoren, 4 displeyen proteusa egin genuen. Horretarako, zein tamainatakoa izan behar zuen erabaki eta handiak izan behar zutela erabaki genuen. Klaseko lau display handi hartu genituen. 4 display jarri ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, atzerazko kontaketa egiteko, arduinoa programatuko dugu. Displayak, 8 segmentukoak dira. 
 Hasieran hurrengo argazkiko eskema egin genuen:
 <p align="center">
   <img width="560" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Display%20proteus.JPG">
 </p>
 
-Baina kable asko behar genuela konturatu ginen eta ez zen txukuna geratuko. Beraz PCBa egitean, displeya plakaren azpian jarri genuen.
+Baina kable asko behar genuela konturatu ginen eta ez zen txukuna geratuko. Beraz PCBa egitean, zuzenean displeya plakaren azpian jarri genuen.
 
 Ondoren, gure proiektua alimentatu behar genuela konturatu ginen. Horretarako hiru elikatze iturri behar genituen. Arduinoa alimentatzeko bost voltio, hamalau bonbilentzako hamabi voltio eta displayak alimentatzeko bederatzi voltio behar genituen.
 Horretarako, eskema bat egin genuen, hiru aldiz inprimatu eta bakoitzan reguladore desberdinak jarri. 7805 (5 voltio irteeran izateko), 7809 (9 voltio irteeran izateko) eta 7812 (12 voltio izateko irteeran). Eskemaren hasieran, diodo zubi bat jarri dugu, hau, lau diodo jarraian jartzea da eta korronte alterno bat zuzena bihurtzeko jartzen da.
