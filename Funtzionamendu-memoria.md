@@ -34,7 +34,7 @@ Hasieran hurrengo argazkiko eskema egin genuen:
 <p align="center">
   <img width="560" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Display%20proteus.JPG">
 </p>
-
+Ikusten deneez, displayen segmentu bakoitzeko pin bat jarri dugu eta transistorearen emisorera doaz. Transistorearen basetik erresistentzia bat eta beste pin bat jarri dugu. Eta kolektoreak, eskemaren positibora doaz.
 Baina kable asko behar genuela konturatu ginen eta ez zen txukuna geratuko. Beraz PCBa egitean, zuzenean displeya plakaren azpian jarri genuen.
 
 Ondoren, gure proiektua alimentatu behar genuela konturatu ginen. Horretarako hiru elikatze iturri behar genituen. Arduinoa alimentatzeko bost voltio, hamalau bonbilentzako hamabi voltio eta displayak alimentatzeko bederatzi voltio behar genituen.
@@ -46,10 +46,12 @@ Eskema horren hasieran, transformadore bat jarriko dugu entxufeak ematen digun 2
 
 ## 3.3.   PCBen diseinua
 Eskemak egin ondoren, eskemaren PCBak diseinatu genituen ondoren imprimatzeko. PCBa bukatuta zegoenean, Circuit Cam programa erabili dugu artxiboak deskargatzeko eta LPKF makinan eskemak imprimatzeko.
-Argazki hau, 14 bonbilen PCBaren diseinua da.
+Argazki hau, 14 bonbilen PCBaren diseinua da. 
 <p align="center">
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20PCB.JPG">
 </p>
+Bukatu genuenean, lehen esan bezala, Circuit Cam programan sartu genuen eta ondoren LPKF plaka inprimagailuan inprimatu genuen. Alde batetik inprimatu genuen beste aldean konponente elektronikoak jartzeko. 
+Ondoren, displeyen PCBa diseinatu genuen. 
 
 ## 3.4.	Hardwarea
 Eskemak eta arduinoko programa egin ondoren, proiektuaren txasisa egin genuen. Ze materialez egitea pentsatzean, metalezko xaflez egitea erabaki genuen. Metalezko kaxa handi bat egiten hasi ginen, displayak oso handiak zirelako eta bestela sartzen ez zirelako. Gainera, 14 bonbilak fila batean jarri behar genituen eta kaixa oso luzea izan behar zuen.
@@ -60,6 +62,11 @@ Gainera, kaixa barruan entxufe bat jarri genuen sonometroa alimentatzeko.
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Kaixa.JPG">
 </p>
 
+## 3.5 Martxan jartzea
+Lehenbizi, arduinoa programatu genuen. Probak egin genituen eta funtzionatzean, plakak txasisean lotu eta kableatu genituen.
+Funtzionatzean, bonbilak eta displayak pegatu genituen.
+Ondoren, zarata egingo dugu eta sonometroa begiratuko dugu bonbilekin konparatzeko. Zarata asko egitean bonbila gorri bat pizten bada, ondo dagoela esan nahi du eta zarata gutxi dagoenean led berde bat pizten bada berriz ondo dagoela konprobatuko dugu. 
+Gainera, arduinoak hartzen dituen datuak konprobatuko ditugu.
 
 
 
