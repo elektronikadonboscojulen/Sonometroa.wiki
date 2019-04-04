@@ -3,7 +3,7 @@
 
 Egileak: Lander Pedruezo, Aitor Pazos eta Julen Perez.
 
-## SARRERA
+## 1. SARRERA
 Aitor Pazos, Lander Pedruezo eta Julen Pérez ikasleak gara eta gure azken erronka presentatuko dugu.
 Azken proiektu honetan, sonometro-dosimetro bat egingo dugu.
 
@@ -19,20 +19,20 @@ Sonometroak dezibelioak neurtuko ditu, eta zenbaki batzuk irakurriko ditu dezibe
 14 LED jarri ditugu guztira prozesu hau egiteko.
 Gainera, dezibelio kopurua arriskutsua denean, 4 display jarri ditugu atzerako kontaketa egiteko eta zenbat denbora egon gaitezkeen giro horretan jakiteko.
 
-## HELBURUA
+## 2. HELBURUA
 Gure proiektuaren helburua, gure entzumena zaintzea da. Geroz eta kontaminazio akustiko gehiago dago gure inguruan, eta horrek, pertsonei etorkizunean entzumenean arazo larriak edukitzea bultzatu dezake.
 Proiektua edozein pertsonentzako egokia izan daiteke, zarata guztiontzat kaltegarria delako, baina adibidez, haurren jangela baterako oso egokia dela pentsatzen dugu, han zarata handia dagoelako eta aurren entzumena bereziki asko zaindu behar delako. 
 Gainera, jarri ditugun 14 bonbilak asko argitzea kontutan hartu dugu eta displayak oso handiak jarri ditugu urrutitik ondo ikusteko. 
 Gure helburua, proiektua ahalik eta hoberen egitea da gure entzumena oso garrantzitsua delako.
 
-## FUNTZIONAMENTU MEMORIA
+## 3. FUNTZIONAMENTU MEMORIA
 Atal honetan, proiektua nola egin dugun zehaztasunez azalduko dugu. Hainbat ataletan sailkatuko dugu txukunagoa egiteko.
  
 ## 3.1 Alternatibak
 Proiektua aurkeztu zigutenean, lehenbizi, proiektua nola egin genezakegun interneten begiratu genuen.
 Hasieran, sonometro bat nola eraikitzea erakusten ziguten webguneetara sartu ginen, baina arduinoko audio sentsoreak ez zuen guk behar genuen audioko rangoa hartzen. 
 Beraz bi alternatiba nagusi sortu ziren:
-### 3.1.1. Sonometroa arduinarekin eraikitzea:
+### 3.1.1. Sonometroa arduinoarekin eraikitzea
 
 KY-038 audio sensorea erabiliz, seinalea arduinora bidaliko du. Audio sensorea rango murriztua duenez, ez zigun balio eta gainera, ez zen zehatza.
 <p align="center">
@@ -40,7 +40,7 @@ KY-038 audio sensorea erabiliz, seinalea arduinora bidaliko du. Audio sensorea r
 </p>
 
 
-### 3.1.2. Sonometro bat erosi:
+### 3.1.2. Sonometro bat erosi
 Sonometro bat erosi eta seinalea arduinora eraman. Sonometro profesional bat denez, askoz zehatzagoa da. Gure proiektuan zehaztasun osoa nahi dugunez, sonometro profesional bat erostea aukeratu genuen. Horrela, sonometroa dezibelioak neurtuko ditu. Aukera hau oso garestia da sonometro profesionalak diru asko balio dutelako, baina prototipo bat denez alternatiba hau aukeratu dugu proiektua egiteko.
 Guk aukeratutako sonometroa:
 <p align="center">
@@ -101,7 +101,7 @@ Funtzionatzean, bonbilak eta displayak pegatu genituen.
 Ondoren, zarata egingo dugu eta sonometroa begiratuko dugu bonbilekin konparatzeko. Zarata asko egitean bonbila gorri bat pizten bada, ondo dagoela esan nahi du eta zarata gutxi dagoenean led berde bat pizten bada berriz ondo dagoela konprobatuko dugu. 
 Gainera, arduinoak hartzen dituen datuak konprobatuko ditugu.
 
-## MARTXAN JARTZEA 
+## 4. MARTXAN JARTZEA 
 Proiektu hau martxan jartzeko, lehenbizi metalezko kaixa montatu genuen proiektuaren txasisa edukitzeko. Kaixa montatzeko, eskuadrak erabiliz egin genuen.
 Gero, beharrezko zuloak egin genituen zerra elektrikoarekin.
 Lau displayak beharrezko zuloetan itsatsi genituen.
@@ -111,13 +111,13 @@ Gero, bonbilen gainean metakrilatoak jarri genituen kolore desberdina izateko.
 Eta gero, arduinoa, tranformadorea eta plakak, proiektuaren basean pegatu genituen torlojuak erabiliz.
 Bukatu genuenean, arduinoak ez zuen esaten geniona egiten. Konturatu ginen kableen konexioak zirela eta bonbilen beste eskema bat egin behar izan genuen konektoreak zuzenean arduino megaren gainean egoteko. 
 
-## AURREKONTUA
+## 5. AURREKONTUA
 Hau izan da gure proiektuak balio duena.
 <p align="center">
   <img width="460" height="300" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Aurrekontua.JPG">
 </p>
 
-## ONDORIOAK
+## 6. ONDORIOAK
 Proiektu honen ondorioa, gure entzumena asko zaindu behar dugula da. Zarata asko dagoen leku batean denbora asko egoten bagara, konpondu ezin daitezkeen arazoak eduki dezakegu entzumenean. Horretarako erabilgarria dela uste dugu gure proiektua.
 Gainera, arduinoa erabiltzen gehiago ikasi dugu.
 
