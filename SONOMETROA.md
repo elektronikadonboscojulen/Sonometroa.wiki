@@ -90,7 +90,7 @@ Gainera, kaixa barruan entxufe bat jarri genuen sonometroa alimentatzeko.
 
 ## 3.5 Martxan jartzea
 Lehenbizi, arduinoa programatu genuen. Probak egin genituen eta funtzionatzean, plakak txasisean lotu eta kableatu genituen. 
-        Sonometroa/PROGRAMA-FINAL.ino 
+        https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino
 Funtzionatzean, bonbilak eta displayak pegatu genituen.
 Ondoren, zarata egingo dugu eta sonometroa begiratuko dugu bonbilekin konparatzeko. Zarata asko egitean bonbila gorri bat pizten bada, ondo dagoela esan nahi du eta zarata gutxi dagoenean led berde bat pizten bada berriz ondo dagoela konprobatuko dugu. 
 Gainera, arduinoak hartzen dituen datuak konprobatuko ditugu.
