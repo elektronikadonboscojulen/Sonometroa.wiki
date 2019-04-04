@@ -50,12 +50,13 @@ Guk aukeratutako sonometroa:
 Alternatiba aukeratuta, proiektua nola egin zitekeen pentsatu genuen, eta lehenbizi bonbilen proteusa egitea aukeratu genuen.
 Ze bonbila jarri behar genuen erabaki genuen. Argi asko eman behar zuela erabaki genuen, proiektua jangela baterako egokia zela erabaki genuelako, eta jangelan bonbilak piztu direla ikusteko argi asko eman behar zutelako.
 
-Behin bonbilak erosita,14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. Balio hauek arduino programa egiteko erabili ditugu. Arduino mega bat erabili dugu proiektua egiteko, irteera asko genituelako eta arduino unorekin ezin genuelako egin irteera gutxi dituelako.
+Behin bonbilak erosita,14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. 
+Balio hauek [arduino programa](https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino) egiteko erabili ditugu. Arduino mega bat erabili dugu proiektua egiteko, irteera asko genituelako eta arduino unorekin ezin genuelako egin irteera gutxi dituelako.
 Bonbilen eskema hurrengo hau da.
 <p align="center">
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20proteus.JPG">
 </p>
-Ondoren, 4 displeyen proteusa egin genuen. Horretarako, zein tamainatakoa izan behar zuen erabaki eta handiak izan behar zutela erabaki genuen. Klaseko lau display handi hartu genituen. 4 display jarri ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, atzerazko kontaketa egiteko, arduinoa programatuko dugu. Displayak, 8 segmentukoak dira. 
+Ondoren, 4 displeyen proteusa egin genuen. Horretarako, zein tamainatakoa izan behar zuen erabaki eta handiak izan behar zutela erabaki genuen. Klaseko lau display handi hartu genituen. 4 display jarri ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, atzerazko kontaketa egiteko, [arduino programatuko](https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino) dugu. Displayak, 8 segmentukoak dira. 
 Hasieran hurrengo argazkiko eskema egin genuen:
 <p align="center">
   <img width="560" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Display%20proteus.JPG">
@@ -80,7 +81,7 @@ Bukatu genuenean, lehen esan bezala, Circuit Cam programan sartu genuen eta ondo
 Ondoren, displeyen PCBa diseinatu genuen. 
 
 ## 3.4.	Hardwarea
-Eskemak eta arduinoko programa egin ondoren, proiektuaren txasisa egin genuen. Ze materialez egitea pentsatzean, metalezko xaflez egitea erabaki genuen. Metalezko kaxa handi bat egiten hasi ginen, displayak oso handiak zirelako eta bestela sartzen ez zirelako. Gainera, 14 bonbilak fila batean jarri behar genituen eta kaixa oso luzea izan behar zuen.
+Eskemak eta [arduinoko programa](https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino) egin ondoren, proiektuaren txasisa egin genuen. Ze materialez egitea pentsatzean, metalezko xaflez egitea erabaki genuen. Metalezko kaxa handi bat egiten hasi ginen, displayak oso handiak zirelako eta bestela sartzen ez zirelako. Gainera, 14 bonbilak fila batean jarri behar genituen eta kaixa oso luzea izan behar zuen.
 Bonbilak kolore desberdinekoak izateko, metakrilatozko hiru xafla moztu genituen ondo neurtuta. Xaflak, berdea horia eta gorriak ziren eta kaixan mozketa bat egin genuen bonbilak ikusteko eta gainean hiru xaflak segidan jarri genituen. 
 Gainera, kaixa barruan entxufe bat jarri genuen sonometroa alimentatzeko.
 
@@ -89,8 +90,8 @@ Gainera, kaixa barruan entxufe bat jarri genuen sonometroa alimentatzeko.
 </p>
 
 ## 3.5 Martxan jartzea
-Lehenbizi, arduinoa programatu genuen. Probak egin genituen eta funtzionatzean, plakak txasisean lotu eta kableatu genituen. 
-        https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino
+Lehenbizi, [arduinoa programatu](https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino) genuen. Probak egin genituen eta funtzionatzean, plakak txasisean lotu eta kableatu genituen. 
+        
 Funtzionatzean, bonbilak eta displayak pegatu genituen.
 Ondoren, zarata egingo dugu eta sonometroa begiratuko dugu bonbilekin konparatzeko. Zarata asko egitean bonbila gorri bat pizten bada, ondo dagoela esan nahi du eta zarata gutxi dagoenean led berde bat pizten bada berriz ondo dagoela konprobatuko dugu. 
 Gainera, arduinoak hartzen dituen datuak konprobatuko ditugu.
