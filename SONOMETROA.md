@@ -1,4 +1,6 @@
-## CIFP DON BOSCO LHII. Elektronika departamentua
+## ## ## SONOMETROA
+## Elektronika departamentua
+
 
 Egileak: Lander Pedruezo, Aitor Pazos eta Julen Perez.
 
@@ -52,15 +54,19 @@ Ze bonbila jarri behar genuen erabaki genuen. Argi asko eman behar zuela erabaki
 
 Behin bonbilak erosita,14 bonbila jartzea erabiki genuen. Arduinon, 0-50 arte berdea izango da, 50-90 arte horia eta 90-140 harte gorria. 
 Balio hauek [arduino programa](https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino) egiteko erabili ditugu. Arduino mega bat erabili dugu proiektua egiteko, irteera asko genituelako eta arduino unorekin ezin genuelako egin irteera gutxi dituelako.
-Bonbilen eskema hurrengo hau da.
+Bonbilen eskema hurrengo hau da. 
+
 <p align="center">
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20proteus.JPG">
 </p>
+
 Ondoren, 4 displeyen proteusa egin genuen. Horretarako, zein tamainatakoa izan behar zuen erabaki eta handiak izan behar zutela erabaki genuen. Klaseko lau display handi hartu genituen. 4 display jarri ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, atzerazko kontaketa egiteko, [arduino programatuko](https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino) dugu. Displayak, 8 segmentukoak dira. 
 Hasieran hurrengo argazkiko eskema egin genuen:
+
 <p align="center">
   <img width="560" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Display%20proteus.JPG">
 </p>
+
 Ikusten deneez, displayen segmentu bakoitzeko pin bat jarri dugu eta transistorearen emisorera doaz. Transistorearen basetik erresistentzia bat eta beste pin bat jarri dugu. Eta kolektoreak, eskemaren positibora doaz.
 Baina kable asko behar genuela konturatu ginen eta ez zen txukuna geratuko. Beraz PCBa egitean, zuzenean displeya plakaren azpian jarri genuen.
 
