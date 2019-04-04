@@ -38,7 +38,7 @@ KY-038 audio sensorea erabiliz, seinalea arduinora bidaliko du. Audio sensorea r
 <p align="center">
   <img width="360" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Arduino%201.JPG">
 </p>
-
+<p align="center">Irudia1: Sonometroa</p>
 
 ### 3.1.2. Sonometro bat erosi
 Sonometro bat erosi eta seinalea arduinora eraman. Sonometro profesional bat denez, askoz zehatzagoa da. Gure proiektuan zehaztasun osoa nahi dugunez, sonometro profesional bat erostea aukeratu genuen. Horrela, sonometroa dezibelioak neurtuko ditu. Aukera hau oso garestia da sonometro profesionalak diru asko balio dutelako, baina prototipo bat denez alternatiba hau aukeratu dugu proiektua egiteko.
@@ -46,6 +46,7 @@ Guk aukeratutako sonometroa:
 <p align="center">
   <img width="160" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Arduino%202.JPG">
 </p>
+<p align="center">Irudia2: Sonometroa</p>
 
 ## 3.2 Proteus eskemak
 Alternatiba aukeratuta, proiektua nola egin zitekeen pentsatu genuen, eta lehenbizi bonbilen proteusa egitea aukeratu genuen.
@@ -58,6 +59,7 @@ Bonbilen eskema hurrengo hau da.
 <p align="center">
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20proteus.JPG">
 </p>
+<p align="center">Irudia3: Sonometroa</p>
 
 Ondoren, 4 displeyen proteusa egin genuen. Horretarako, zein tamainatakoa izan behar zuen erabaki eta handiak izan behar zutela erabaki genuen. Klaseko lau display handi hartu genituen. 4 display jarri ditugu arriskutsua den zarata dagoenean zarata horretan zenbat denbora egon gaitezen gehienez jakiteko. Displayak, atzerazko kontaketa egiteko, [arduino programatuko](https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino) dugu. Displayak, 8 segmentukoak dira. 
 Hasieran hurrengo argazkiko eskema egin genuen:
@@ -65,6 +67,7 @@ Hasieran hurrengo argazkiko eskema egin genuen:
 <p align="center">
   <img width="560" height="200" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Display%20proteus.JPG">
 </p>
+<p align="center">Irudia4: Sonometroa</p>
 
 Ikusten deneez, displayen segmentu bakoitzeko pin bat jarri dugu eta transistorearen emisorera doaz. Transistorearen basetik erresistentzia bat eta beste pin bat jarri dugu. Eta kolektoreak, eskemaren positibora doaz.
 Baina kable asko behar genuela konturatu ginen eta ez zen txukuna geratuko. Beraz PCBa egitean, zuzenean displeya plakaren azpian jarri genuen.
@@ -74,6 +77,7 @@ Horretarako, eskema bat egin genuen, hiru aldiz inprimatu eta bakoitzan regulado
 <p align="center">
   <img width="500" height="250" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Alimentazioa.JPG">
 </p>
+<p align="center">Irudia5: Sonometroa</p>
 Eskema horren hasieran, transformadore bat jarriko dugu entxufeak ematen digun 230 voltioak 20 voltioetara jeisteko.
 
 ## 3.3.   PCBen diseinua
@@ -82,6 +86,7 @@ Argazki hau, 14 bonbilen PCBaren diseinua da.
 <p align="center">
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Ledak%20PCB.JPG">
 </p>
+<p align="center">Irudia6: Sonometroa</p>
 Bukatu genuenean, lehen esan bezala, Circuit Cam programan sartu genuen eta ondoren LPKF plaka inprimagailuan inprimatu genuen. Alde batetik inprimatu genuen beste aldean konponente elektronikoak jartzeko. 
 Ondoren, displeyen PCBa diseinatu genuen. 
 
@@ -93,6 +98,7 @@ Gainera, kaixa barruan entxufe bat jarri genuen sonometroa alimentatzeko.
 <p align="center">
   <img width="500" height="350" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Kaixa.JPG">
 </p>
+<p align="center">Irudia7: Sonometroa</p>
 
 ## 3.5 Martxan jartzea
 Lehenbizi, [arduinoa programatu](https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/PROGRAMA-FINAL.ino) genuen. Probak egin genituen eta funtzionatzean, plakak txasisean lotu eta kableatu genituen. 
@@ -116,6 +122,7 @@ Hau izan da gure proiektuak balio duena.
 <p align="center">
   <img width="460" height="300" src="https://github.com/elektronikadonboscojulen/Sonometroa/blob/master/Aurrekontua.JPG">
 </p>
+<p align="center">Taula1: Aurrekontua</p>
 
 ## 6. ONDORIOAK
 Proiektu honen ondorioa, gure entzumena asko zaindu behar dugula da. Zarata asko dagoen leku batean denbora asko egoten bagara, konpondu ezin daitezkeen arazoak eduki dezakegu entzumenean. Horretarako erabilgarria dela uste dugu gure proiektua.
