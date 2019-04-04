@@ -1,6 +1,5 @@
-## ## ## SONOMETROA
-## Elektronika departamentua
 
+## Elektronika departamentua
 
 Egileak: Lander Pedruezo, Aitor Pazos eta Julen Perez.
 
