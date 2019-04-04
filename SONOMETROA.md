@@ -1,8 +1,4 @@
-## CIFP DON BOSCO LHII
-
-## ELEKTRONIKA DEPARTAMENTUA
-
-# Sonometroa
+## CIFP DON BOSCO LHII. Elektronika departamentua
 
 Egileak: Lander Pedruezo, Aitor Pazos eta Julen Perez.
 
